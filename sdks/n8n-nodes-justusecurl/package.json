@@ -8,7 +8,7 @@
   "author": { "name": "justusecurl", "email": "jordan@justusecurl.com" },
   "repository": {
     "type": "git",
-    "url": "https://github.com/jdnoc/justusecurl-mcp.git",
+    "url": "git+https://github.com/jdnoc/justusecurl-mcp.git",
     "directory": "sdks/n8n-nodes-justusecurl"
   },
   "main": "index.js",

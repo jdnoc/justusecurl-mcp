@@ -19,7 +19,7 @@
   "homepage": "https://justusecurl.com/docs/",
   "repository": {
     "type": "git",
-    "url": "https://github.com/jdnoc/justusecurl-mcp.git",
+    "url": "git+https://github.com/jdnoc/justusecurl-mcp.git",
     "directory": "sdks/js"
   },
   "license": "MIT",

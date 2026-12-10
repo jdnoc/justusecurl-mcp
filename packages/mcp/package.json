@@ -4,7 +4,7 @@
   "description": "Official Model Context Protocol (MCP) server for justusecurl — 103 live structured web-data tools across search, social, e-commerce, eBay Live, prediction markets, multi-book sports odds, finance, H-1B salaries, USDA nutrition, and free trends/benchmarks behind one API key or OAuth.",
   "type": "module",
   "bin": {
-    "justusecurl-mcp": "./bin/justusecurl-mcp.js"
+    "justusecurl-mcp": "bin/justusecurl-mcp.js"
   },
   "files": [
     "bin/",
@@ -30,7 +30,7 @@
   "homepage": "https://justusecurl.com/mcp/",
   "repository": {
     "type": "git",
-    "url": "https://github.com/jdnoc/justusecurl-mcp.git",
+    "url": "git+https://github.com/jdnoc/justusecurl-mcp.git",
     "directory": "packages/mcp"
   },
   "license": "MIT",
