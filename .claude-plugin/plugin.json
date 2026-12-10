@@ -1,0 +1,25 @@
+{
+  "name": "justusecurl",
+  "version": "1.4.0",
+  "description": "103 live structured web-data MCP tools: search, social, e-commerce, eBay Live, prediction markets, multi-book sports odds & edge, Yahoo Finance, H-1B salaries, USDA nutrition, ads, real estate, and free trends/benchmarks.",
+  "author": {
+    "name": "justusecurl",
+    "email": "jordan@justusecurl.com",
+    "url": "https://justusecurl.com"
+  },
+  "homepage": "https://justusecurl.com/mcp/",
+  "repository": "https://github.com/jdnoc/justusecurl-mcp",
+  "license": "MIT",
+  "keywords": [
+    "mcp",
+    "web-data",
+    "search",
+    "prediction-markets",
+    "sports-odds",
+    "ebay-live",
+    "finance",
+    "ecommerce",
+    "lead-generation",
+    "h1b"
+  ]
+}

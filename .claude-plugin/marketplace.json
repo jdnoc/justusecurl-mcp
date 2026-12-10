@@ -1,0 +1,21 @@
+{
+  "name": "justusecurl",
+  "owner": {
+    "name": "justusecurl",
+    "email": "jordan@justusecurl.com",
+    "url": "https://justusecurl.com"
+  },
+  "metadata": {
+    "description": "Official justusecurl plugin marketplace — 103 live structured web-data tools behind one prepaid API key or OAuth login.",
+    "version": "1.4.0"
+  },
+  "plugins": [
+    {
+      "name": "justusecurl",
+      "source": "./",
+      "description": "103 live structured web-data tools: eBay Live, Kalshi & Polymarket, multi-book sports odds & edge, Yahoo Finance, SEC EDGAR, H-1B salaries, Google SERP/Maps/Trends, Meta/Google/LinkedIn ads, social media, resale marketplaces, and 6 free trends/benchmarks tools.",
+      "version": "1.4.0",
+      "category": "data"
+    }
+  ]
+}

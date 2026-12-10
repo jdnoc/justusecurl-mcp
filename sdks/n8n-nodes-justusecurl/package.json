@@ -1,0 +1,28 @@
+{
+  "name": "n8n-nodes-justusecurl",
+  "version": "1.0.0",
+  "description": "Official n8n community node for justusecurl — live web data APIs (URL to Markdown, YouTube, Reddit, LinkedIn, Indeed, Zillow, Redfin, Airbnb, Amazon, Walmart, Target, Shopify, TikTok, App Store, Bing/DDG) & Historical Trends.",
+  "keywords": ["n8n-community-node-package", "justusecurl", "scraping", "markdown", "youtube", "reddit", "real-estate", "ecommerce"],
+  "license": "MIT",
+  "homepage": "https://justusecurl.com/docs/",
+  "author": { "name": "justusecurl", "email": "jordan@justusecurl.com" },
+  "repository": {
+    "type": "git",
+    "url": "https://github.com/jdnoc/justusecurl-mcp.git",
+    "directory": "sdks/n8n-nodes-justusecurl"
+  },
+  "main": "index.js",
+  "scripts": {
+    "build": "tsc"
+  },
+  "files": ["dist"],
+  "n8n": {
+    "n8nNodesApiVersion": 1,
+    "credentials": ["dist/credentials/JustUseCurlApi.credentials.js"],
+    "nodes": ["dist/nodes/JustUseCurl/JustUseCurl.node.js"]
+  },
+  "devDependencies": {
+    "n8n-workflow": "^1.80.0",
+    "typescript": "^5.8.0"
+  }
+}

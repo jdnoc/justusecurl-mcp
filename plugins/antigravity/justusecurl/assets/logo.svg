@@ -1,0 +1,17 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 128 128" width="128" height="128" role="img" aria-label="justusecurl">
+  <defs>
+    <linearGradient id="juc-bg" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0%" stop-color="#0f172a"/>
+      <stop offset="100%" stop-color="#1e293b"/>
+    </linearGradient>
+    <radialGradient id="juc-glow" cx="0.28" cy="0.2" r="0.8">
+      <stop offset="0%" stop-color="#38bdf8" stop-opacity="0.28"/>
+      <stop offset="100%" stop-color="#38bdf8" stop-opacity="0"/>
+    </radialGradient>
+  </defs>
+  <rect x="4" y="4" width="120" height="120" rx="28" fill="url(#juc-bg)"/>
+  <rect x="4" y="4" width="120" height="120" rx="28" fill="url(#juc-glow)"/>
+  <rect x="5" y="5" width="118" height="118" rx="27" fill="none" stroke="#94a3b8" stroke-opacity="0.28" stroke-width="2"/>
+  <path d="M26 44L47 64L26 84" fill="none" stroke="#ffffff" stroke-width="9" stroke-linecap="round" stroke-linejoin="round"/>
+  <path d="M58 64C58 53 67 48 75 54C80 58 84 64 89 69C96 76 105 71 105 64C105 53 96 48 88 54C83 58 79 64 74 69C67 76 58 71 58 64Z" fill="none" stroke="#38bdf8" stroke-width="8.5" stroke-linecap="round" stroke-linejoin="round"/>
+</svg>

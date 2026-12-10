@@ -1,0 +1,22 @@
+{
+  "name": "justusecurl",
+  "displayName": "justusecurl Web Data",
+  "version": "1.4.0",
+  "description": "Query 103 live structured web-data MCP tools — search, social, e-commerce, eBay Live, prediction markets, multi-book sports odds & edge, Yahoo Finance, SEC EDGAR, H-1B salaries, USDA nutrition, and free trends/benchmarks — with valid-record billing only ($0.00 on errors).",
+  "logo": "assets/logo.svg",
+  "author": {
+    "name": "justusecurl",
+    "url": "https://justusecurl.com"
+  },
+  "homepage": "https://justusecurl.com/mcp/",
+  "repository": {
+    "type": "git",
+    "url": "https://github.com/jdnoc/justusecurl-mcp"
+  },
+  "license": "MIT",
+  "suggestedPrompts": [
+    "Find the biggest probability gaps between sportsbooks and prediction markets in today's NBA slate",
+    "Pull recent eBay Live sold comps for graded Pokemon cards and summarize median and max prices",
+    "Check FY2026 H-1B salaries and top sponsors for Staff Software Engineer roles in New York"
+  ]
+}

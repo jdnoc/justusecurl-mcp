@@ -1,0 +1,43 @@
+{
+  "$schema": "https://static.modelcontextprotocol.io/schemas/2025-07-09/server.schema.json",
+  "name": "com.justusecurl/mcp",
+  "description": "103 live structured web-data tools across search, social, e-commerce, eBay Live, prediction markets, sports odds & edge, Yahoo Finance, H-1B salaries, USDA nutrition, ads, real estate & free trends/benchmarks. Valid-record billing only ($0.00 on errors).",
+  "status": "active",
+  "repository": {
+    "url": "https://github.com/jdnoc/justusecurl-mcp",
+    "source": "github"
+  },
+  "version": "1.4.0",
+  "remotes": [
+    {
+      "type": "streamable-http",
+      "url": "https://api.justusecurl.com/mcp",
+      "headers": [
+        {
+          "name": "Authorization",
+          "description": "Bearer <JUSTUSECURL_API_KEY> (free $0.50 trial at https://justusecurl.com/account/?mode=signup; optional for free trends_* and benchmarks_* tools)",
+          "isRequired": false,
+          "isSecret": true
+        }
+      ]
+    }
+  ],
+  "packages": [
+    {
+      "registryType": "npm",
+      "identifier": "@justusecurl/mcp",
+      "version": "1.4.0",
+      "transport": {
+        "type": "stdio"
+      },
+      "environmentVariables": [
+        {
+          "name": "JUSTUSECURL_API_KEY",
+          "description": "Your justusecurl API key (juc_live_...). Free $0.50 trial at https://justusecurl.com/account/.",
+          "isRequired": false,
+          "isSecret": true
+        }
+      ]
+    }
+  ]
+}

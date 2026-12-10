@@ -1,0 +1,27 @@
+{
+  "name": "justusecurl",
+  "version": "1.0.0",
+  "description": "Official zero-dependency JavaScript/TypeScript SDK for api.justusecurl.com (16 live web-data APIs + free Historical Trends).",
+  "type": "module",
+  "main": "./src/index.js",
+  "types": "./src/index.d.ts",
+  "exports": {
+    ".": {
+      "types": "./src/index.d.ts",
+      "import": "./src/index.js"
+    }
+  },
+  "files": ["src/", "README.md"],
+  "scripts": {
+    "test": "node --test test/*.test.js"
+  },
+  "keywords": ["justusecurl", "web-scraping", "markdown", "rag", "youtube", "reddit", "zillow", "redfin", "airbnb", "amazon", "shopify"],
+  "homepage": "https://justusecurl.com/docs/",
+  "repository": {
+    "type": "git",
+    "url": "https://github.com/jdnoc/justusecurl-mcp.git",
+    "directory": "sdks/js"
+  },
+  "license": "MIT",
+  "engines": { "node": ">=20.0.0" }
+}

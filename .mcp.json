@@ -1,0 +1,8 @@
+{
+  "mcpServers": {
+    "justusecurl": {
+      "type": "http",
+      "url": "https://api.justusecurl.com/mcp"
+    }
+  }
+}
