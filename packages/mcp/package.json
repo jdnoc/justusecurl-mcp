@@ -1,6 +1,7 @@
 {
   "name": "@justusecurl/mcp",
-  "version": "1.4.0",
+  "mcpName": "com.justusecurl/mcp",
+  "version": "1.4.1",
   "description": "Official Model Context Protocol (MCP) server for justusecurl — 103 live structured web-data tools across search, social, e-commerce, eBay Live, prediction markets, multi-book sports odds, finance, H-1B salaries, USDA nutrition, and free trends/benchmarks behind one API key or OAuth.",
   "type": "module",
   "bin": {
