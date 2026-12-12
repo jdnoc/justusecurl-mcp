@@ -1,5 +1,7 @@
 # @justusecurl/mcp — Official justusecurl MCP Server
 
+[![Indexed on TensorBlock MCP Index](https://mcp-index.tensorblock.co/v1/servers/github-jdnoc-justusecurl-mcp-6853f49e/badge.svg)](https://www.tensorblock.co/mcp/servers/github-jdnoc-justusecurl-mcp-6853f49e)
+
 Give Claude, ChatGPT, Antigravity, Cursor, Windsurf, Codex, VS Code, or any Model Context Protocol (MCP) agent live access to **103 structured web-data tools** (97 live metered endpoints + 6 free zero-auth Historical Trends & AI Benchmarks tools) behind one prepaid API key or OAuth 2.1 login — billed strictly per valid record (`$0.00` on errors or empty results).
 
 ## Remote Streamable HTTP (Recommended — Zero Local Install)
